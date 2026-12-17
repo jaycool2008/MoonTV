@@ -71,16 +71,10 @@ http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226345/index.m3u8
 https://hwapi.yntv.net/62hdvf/q9vs1b.m3u8
 #EXTINF:-1 tvg-id="云南" tvg-name="云南" tvg-logo="https://tb.zbds.top/logo/云南.png" group-title="卫视频道",云南 线路2
 https://hwapi.yntv.net/62hdvf/rjwt14.m3u8
-#EXTINF:-1 tvg-id="北京" tvg-name="北京" tvg-logo="https://tb.zbds.top/logo/北京.png" group-title="卫视频道",北京
-https://live.xmcdn.com/live/964/64.m3u8
-#EXTINF:-1 tvg-id="北京" tvg-name="北京" tvg-logo="https://tb.zbds.top/logo/北京.png" group-title="卫视频道",北京 线路2
-https://satellitepull.cnr.cn/live/wxbjxwgb/playlist.m3u8
 #EXTINF:-1 tvg-id="吉林" tvg-name="吉林" tvg-logo="https://tb.zbds.top/logo/吉林.png" group-title="卫视频道",吉林
 http://ottrrs.hl.chinamobile.com/TVOD/88888888/224/3221226397/index.m3u8
 #EXTINF:-1 tvg-id="吉林" tvg-name="吉林" tvg-logo="https://tb.zbds.top/logo/吉林.png" group-title="卫视频道",吉林 线路2
 https://stream2.jlntv.cn/jilin1/sd/live.m3u8
-#EXTINF:-1 tvg-id="吉林" tvg-name="吉林" tvg-logo="https://tb.zbds.top/logo/吉林.png" group-title="卫视频道",吉林 线路3
-https://satellitepull.cnr.cn/live/wxjlxcgb/playlist.m3u8
 #EXTINF:-1 tvg-id="安徽" tvg-name="安徽" tvg-logo="https://tb.zbds.top/logo/安徽.png" group-title="卫视频道",安徽
 http://ottrrs.hl.chinamobile.com/TVOD/88888888/224/3221226391/index.m3u8
 #EXTINF:-1 tvg-id="安徽" tvg-name="安徽" tvg-logo="https://tb.zbds.top/logo/安徽.png" group-title="卫视频道",安徽 线路2
@@ -115,29 +109,23 @@ http://ali-m-l.cztv.com/channels/lantian/channel07/1080p.m3u8
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226465/index.m3u8
 #EXTINF:-1 tvg-id="海南" tvg-name="海南" tvg-logo="https://tb.zbds.top/logo/海南.png" group-title="卫视频道",海南 线路2
 http://ottrrs.hl.chinamobile.com/TVOD/88888888/224/3221226465/index.m3u8
-#EXTINF:-1 tvg-id="海南" tvg-name="海南" tvg-logo="https://tb.zbds.top/logo/海南.png" group-title="卫视频道",海南 线路3
-http://ls.qingting.fm/live/1861.m3u8
 #EXTINF:-1 tvg-id="深圳" tvg-name="深圳" tvg-logo="https://tb.zbds.top/logo/深圳.png" group-title="卫视频道",深圳
 http://ottrrs.hl.chinamobile.com/TVOD/88888888/224/3221226313/index.m3u8
 #EXTINF:-1 tvg-id="深圳" tvg-name="深圳" tvg-logo="https://tb.zbds.top/logo/深圳.png" group-title="卫视频道",深圳 线路2
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226313/index.m3u8
 #EXTINF:-1 tvg-id="湖南" tvg-name="湖南" tvg-logo="https://tb.zbds.top/logo/湖南.png" group-title="卫视频道",湖南
 https://txmov2.a.kwimgs.com/bs3/video-hls/5199687338554291078_hlsb.m3u8
-#EXTINF:-1 tvg-id="甘肃" tvg-name="甘肃" tvg-logo="https://tb.zbds.top/logo/甘肃.png" group-title="卫视频道",甘肃
-https://satellitepull.cnr.cn/live/wxgshhzs/playlist.m3u8
-#EXTINF:-1 tvg-id="甘肃" tvg-name="甘肃" tvg-logo="https://tb.zbds.top/logo/甘肃.png" group-title="卫视频道",甘肃 线路2
-https://satellitepull.cnr.cn/live/wxgsdstb/playlist.m3u8
 #EXTINF:-1 tvg-id="贵州" tvg-name="贵州" tvg-logo="https://tb.zbds.top/logo/贵州.png" group-title="卫视频道",贵州
 http://ottrrs.hl.chinamobile.com/TVOD/88888888/224/3221226474/index.m3u8
 #EXTINF:-1 tvg-id="辽宁" tvg-name="辽宁" tvg-logo="https://tb.zbds.top/logo/辽宁.png" group-title="卫视频道",辽宁
 http://ottrrs.hl.chinamobile.com/TVOD/88888888/224/3221226546/index.m3u8
-#EXTINF:-1 tvg-id="辽宁" tvg-name="辽宁" tvg-logo="https://tb.zbds.top/logo/辽宁.png" group-title="卫视频道",辽宁 线路2
-https://ls.qingting.fm/live/1099/64k.m3u8
 #EXTINF:-1 tvg-id="重庆" tvg-name="重庆" tvg-logo="https://tb.zbds.top/logo/重庆.png" group-title="卫视频道",重庆
 http://ottrrs.hl.chinamobile.com/TVOD/88888888/224/3221226409/index.m3u8
-#EXTINF:-1 tvg-id="陕西" tvg-name="陕西" tvg-logo="https://tb.zbds.top/logo/陕西.png" group-title="卫视频道",陕西
-http://ls.qingting.fm/live/1222.m3u8
+#EXTINF:-1 tvg-id="北京" tvg-name="北京" tvg-logo="https://tb.zbds.top/logo/北京.png" group-title="卫视频道",北京
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225728/index.m3u8
+#EXTINF:-1 tvg-id="北京" tvg-name="北京" tvg-logo="https://tb.zbds.top/logo/北京.png" group-title="卫视频道",北京 线路2
+http://ottrrs.hl.chinamobile.com/TVOD/88888888/224/3221225728/index.m3u8
 #EXTINF:-1 tvg-id="黑龙江" tvg-name="黑龙江" tvg-logo="https://tb.zbds.top/logo/黑龙江.png" group-title="卫视频道",黑龙江
-https://ls.qingting.fm/live/4974/64k.m3u8
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226327/index.m3u8
 #EXTINF:-1 tvg-id="黑龙江" tvg-name="黑龙江" tvg-logo="https://tb.zbds.top/logo/黑龙江.png" group-title="卫视频道",黑龙江 线路2
-https://ls.qingting.fm/live/4972/64k.m3u8
+http://ottrrs.hl.chinamobile.com/TVOD/88888888/224/3221226327/index.m3u8
