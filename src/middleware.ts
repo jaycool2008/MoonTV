@@ -121,6 +121,7 @@ function shouldSkipAuth(pathname: string): boolean {
     '/_next',
     '/favicon.ico',
     '/robots.txt',
+    '/iptv.m3u',
     '/manifest.json',
     '/icons/',
     '/logo.png',
